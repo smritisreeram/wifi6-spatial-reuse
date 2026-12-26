@@ -23,7 +23,7 @@ Spatial reuse (SR) in IEEE 802.11ax allows a station to ignore inter-BSS transmi
 | **Unseen Hold-Out (400 Deployments)** | CatBoost MAE / RMSE / $R^2$ ($n = 16,464$) | **`6.20 Mbps`** / `11.45 Mbps` / **`0.801`** (vs. `19.53 Mbps` mean baseline) |
 | **Scenario Breakdown** | Scenario 2 (1-4 STA/AP) vs. Scenario 1 (1 STA/AP) | `MAE 3.80 Mbps` ($R^2 = 0.707$) vs. `13.26 Mbps` ($R^2 = 0.521$) |
 | **OBSS/PD Curve Tracking** | Peak mean throughput (Komondor vs. CatBoost) | `-77 dBm` (`27.8 Mbps`) vs. `-75 dBm` (`~2.7 Mbps` log-retransform offset) |
-| **TreeSHAP Top Drivers** | Mean \|SHAP\| in $\log(1 + \text{Mbps})$ ($n = 2,000$) | `num_stas_in_bss` (`0.48`), `interferer_rssi_dbm` (`0.19`), `dist_nearest_obss` (`0.19`) |
+| **TreeSHAP Top Drivers** | Mean \|SHAP\| in $\log(1 + \text{Mbps})$ ($n = 2,000$) | `num_stas_in_bss` (`0.48`), `interferer_rssi_dbm` (`0.19`), `distance_to_nearest_obss_ap_m` (`0.19`) |
 | **Two-Cell Demo Sweep** | Total throughput at `-82 dBm` -> `-75 dBm` (best) | `150.58 -> 155.54 Mbps` (`+3.3%`, Jain `0.990`, PER `0.366 -> 0.509`) |
 | **Deployment Threshold Audit** | BSS A throughput gain vs. `-82 dBm` (400 unseen) | Model sweep `+5.6%` (`42%` oracle) vs. Fixed `-77 dBm` `+6.3%` (`47%`) vs. Oracle `+13.2%` |
 | **Surrogate Serving Speed** | 5-AP, 30-STA layout on laptop CPU (206 tests) | `~5.5 ms` per `/predict` · `~0.1 s` per 21-point `/sweep` |

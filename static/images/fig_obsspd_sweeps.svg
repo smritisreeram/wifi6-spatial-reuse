@@ -76,8 +76,8 @@
 <rect x="503.4" y="309.7" width="5.2" height="5.2" rx="1.2" fill="#d97706" stroke="#ffffff" stroke-width="1.1"/>
 <rect x="183.0" y="88.2" width="152" height="22" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-opacity="0.4"/>
 <text x="259.0" y="103.2" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#2563eb">Peak: 27.8 @ -77 dBm</text>
-<rect x="141.4" y="254.5" width="152" height="22" rx="6" fill="#fffbeb" stroke="#d97706" stroke-opacity="0.45"/>
-<text x="217.4" y="269.5" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#d97706">Peak: 24.7 @ -75 dBm</text>
+<rect x="139.4" y="254.5" width="156" height="22" rx="6" fill="#fffbeb" stroke="#d97706" stroke-opacity="0.45"/>
+<text x="217.4" y="269.5" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#d97706">CatBoost Peak: -75 dBm</text>
 <line x1="461.6" y1="203.4" x2="461.6" y2="302.9" stroke="#64748b" stroke-width="1.5" stroke-dasharray="2 2"/>
 <text x="455.6" y="257.1" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#64748b">~2.7 Mbps offset</text>
 <rect x="548" y="4" width="528" height="382" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
