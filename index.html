@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Data-Driven Performance Modeling of IEEE 802.11ax Spatial Reuse Using Gradient Boosting Regressors">
+  <meta name="keywords" content="IEEE 802.11ax, Spatial Reuse, OBSS/PD, BSS Coloring, Gradient Boosting, CatBoost, SHAP, Throughput Prediction, Machine Learning for Networking">
+  <title>Data-Driven Performance Modeling of IEEE 802.11ax Spatial Reuse Using Gradient Boosting Regressors</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">Data-Driven Performance Modeling of IEEE 802.11ax Spatial Reuse Using Gradient Boosting Regressors</h1>
+
+          <div class="is-size-5 publication-authors">
+            <br>
+            <span class="author-block">
+              <a href="mailto:smriti.sreeram2024@vitstudent.ac.in">Smriti Sreeram</a><sup>*</sup>,
+            </span>
+            <span class="author-block">
+              <a href="mailto:debadutta.khadanga2024@vitstudent.ac.in">Debadutta Khadanga</a>,
+            </span>
+            <span class="author-block">
+              <a href="mailto:jayasubalakshmi.r@vit.ac.in">Jaya Subalakshmi Ramamoorthi</a>
+            </span>
+          </div>
+
+          <div class="is-size-6 publication-authors" style="margin-top: 6px;">
+            <span class="author-block">School of Computer Science and Engineering, Vellore Institute of Technology, Vellore, India</span>
+          </div>
+
+          <div class="is-size-7 publication-authors" style="margin-top: 4px; color: #475569;">
+            <span class="author-block"><sup>*</sup>Presenting author</span>
+          </div>
+
+          <div class="is-size-5 publication-authors" style="margin-top: 10px;">
+            <span class="author-block" style="font-weight: 700; color: #0f766e;">Accepted to IEEE ACCT 2027</span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="./Data-Driven%20Performance%20Modeling%20of%20IEEE%20802.11ax%20Spatial%20Reuse%20Using%20Gradient%20Boosting%20Regressors.pdf" target="_blank" rel="noopener" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="#framework" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-project-diagram"></i>
+                  </span>
+                  <span>Framework</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="#BibTeX" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                    <i class="fas fa-quote-right"></i>
+                  </span>
+                  <span>BibTeX</span>
+                </a>
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <img id="teaser" width="100%" src="./static/images/teaser.svg" alt="IEEE 802.11ax Spatial Reuse Gradient Boosting overview teaser" class="zoomable-img" />
+    </div>
+  </div>
+</section>
+
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <h4 class="subtitle has-text-centered">
+        <div class="content has-text-justified">
+          <p>
+            We build a reproducible gradient-boosting pipeline trained on all <b>42,000 Komondor simulations</b> (83,013 labelled stations across 2,000 deployments) from the public <b>ITU AI/ML Challenge 2021</b> spatial-reuse dataset, predicting per-station IEEE 802.11ax throughput using only <b>13 geometry- and configuration-derived features</b>:
+            <ul>
+              <li><b>Accurate geometry-only throughput surrogates:</b> Evaluated with 5-fold deployment-grouped cross-validation and a locked 20% unseen-deployment hold-out (400 deployments, 16,464 stations), Optuna-tuned <b>CatBoost</b> reaches <code>R² = 0.801</code> and <code>MAE = 6.20 Mbps</code> (vs. <code>19.53 Mbps</code> mean baseline), tracking Komondor's OBSS/PD curve to peak at <code>-75 dBm</code> versus the simulated <code>-77 dBm</code> peak.</li>
+              <li><b>Transparent interpretability &amp; explicit dataset scope:</b> Exact <b>TreeSHAP</b>, scenario-consistent partial dependence (recomputing SR eligibility and SINR at every threshold), and sensitivity sweeps identify BSS size (<code>0.48</code>), strongest interferer RSSI (<code>0.19</code>), and nearest OBSS distance (<code>0.19</code>) as top drivers, while explicitly surfacing fixed ITU settings (<code>20 MHz</code>, <code>CW_min = 16</code>, <code>20 dBm</code>) and the synthetic PER formula.</li>
+              <li><b>Sub-second interactive screening &amp; serving:</b> A single shared radio-model contract powers a <b>FastAPI</b> backend (<code>/predict</code>, <code>/sweep</code>) and 3-page <b>Streamlit</b> dashboard (206 automated tests), evaluating a 5-AP, 30-station layout in <code>~5.5 ms</code> and a 21-point OBSS/PD sweep in <code>~0.1 s</code> - recovering <code>42%</code> of oracle gain (<code>+5.6%</code> over <code>-82 dBm</code>) while revealing why full automation needs a ranking loss.</li>
+            </ul>
+          </p>
+        </div>
+      </h4>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero is-small" style="margin-top: 20px; padding-top: 0px;">
+  <h2 class="title is-4" style="text-align: center;">Scenario Walkthroughs: Spatial Reuse Regimes &amp; Validity Audit</h2>
+  <div class="hero-body">
+    <div class="container carousel-container">
+      <div class="simple-carousel" id="comparison-carousel">
+        <button class="carousel-nav carousel-prev" aria-label="Previous slide">&#10094;</button>
+        <div class="carousel-track-wrap">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <img src="./static/images/compare_twocell.svg" alt="Two-cell demonstration layout threshold sweep comparison" width="100%" class="zoomable-img">
+            </div>
+            <div class="carousel-slide">
+              <img src="./static/images/compare_scen2.svg" alt="Scenario 2 hold-out accuracy and airtime sharing comparison" width="100%" class="zoomable-img">
+            </div>
+            <div class="carousel-slide">
+              <img src="./static/images/compare_scen1.svg" alt="Scenario 1 hold-out accuracy and SINR correlation limit" width="100%" class="zoomable-img">
+            </div>
+            <div class="carousel-slide">
+              <img src="./static/images/compare_limits.svg" alt="Fixed dataset constraints and synthetic PER validity audit" width="100%" class="zoomable-img">
+            </div>
+          </div>
+        </div>
+        <button class="carousel-nav carousel-next" aria-label="Next slide">&#10095;</button>
+        <div class="carousel-dots">
+          <button class="carousel-dot active" data-idx="0" aria-label="Slide 1"></button>
+          <button class="carousel-dot" data-idx="1" aria-label="Slide 2"></button>
+          <button class="carousel-dot" data-idx="2" aria-label="Slide 3"></button>
+          <button class="carousel-dot" data-idx="3" aria-label="Slide 4"></button>
+        </div>
+      </div>
+      <p class="has-text-centered is-size-6" style="color: #666; margin-top: 10px;">
+        Representative sweeps and hold-out breakdowns across the two-cell dashboard preset, ITU-ML5G-PS-004 unseen deployments (400 deployments, 16,464 stations), and fixed-parameter validity boundaries. Click any figure to zoom.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="abstract">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-4">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Spatial reuse (SR) in IEEE 802.11ax lets a station disregard transmission from neighbouring BSSs whose received power falls under an adjustable OBSS/PD threshold. The effect of a particular threshold on throughput depends on how the access points and stations are laid out, on which BSS colours are in use and on the contention inside each BSS, and it is normally estimated with packet-level simulation, which is slow. Our aim was to see how closely gradient-boosted regressors (XGBoost, LightGBM and CatBoost) can approximate that simulation when they are given only quantities that can be computed from the layout. Thirteen such features feed models that predict per-station throughput and packet error rate (PER). Throughput is learned from the public ITU AI/ML Challenge 2021 spatial-reuse dataset (42,000 Komondor simulations, 83,013 labelled stations). The dataset contains no PER, so the PER model is trained on a documented synthetic generator and its scores should not be read as evidence about real links. We evaluate with 5-fold cross-validation grouped by deployment and a 20% hold-out of unseen deployments, with hyperparameters chosen by Optuna. CatBoost is the best model, with a hold-out R² of 0.80 and a mean absolute error of 6.2 Mbps, against 19.5 Mbps for a mean predictor. The predicted mean throughput is highest at an OBSS/PD threshold of -75 dBm, close to the -77 dBm peak which was achieved in the simulations, even though it sits below the simulated level. TreeSHAP, scenario-consistent partial dependence and sensitivity sweeps point to BSS size, interferer power and distance as the main drivers of throughput. The models are exposed through a REST API and an interactive dashboard that predicts a 5-AP, 30-station network in about 5 ms. Because the dataset fixes the contention window, channel width and transmit power, the throughput model cannot say anything about those settings.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-11">
+        <h2 class="title is-4" style="text-align: center;">Model Comparison &amp; Hold-Out Accuracy on Unseen Deployments</h2>
+        <div class="content has-text-justified">
+          <p>
+            To prevent cross-threshold leakage across the 21 OBSS/PD runs of each deployment, we reserve 20% of deployments (<code>400</code> unseen deployments, <code>16,464</code> stations) for final testing and tune XGBoost, LightGBM, and CatBoost using 5-fold <code>GroupKFold</code> with Optuna TPE (60 trials). <b>CatBoost</b> achieves the lowest error on both targets, reaching a hold-out <code>RMSE = 11.45 Mbps</code>, <code>MAE = 6.20 Mbps</code>, and <code>R² = 0.801</code> versus <code>19.53 Mbps</code> for a mean predictor - with stronger accuracy in Scenario 2 (<code>R² = 0.707</code>, <code>MAE = 3.80 Mbps</code>) than Scenario 1 (<code>R² = 0.521</code>, <code>MAE = 13.26 Mbps</code>).
+          </p>
+        </div>
+        <div class="image-area">
+          <figure>
+            <img src="./static/images/fig_model_accuracy.svg" alt="5-fold deployment-grouped CV and unseen hold-out accuracy across models and scenarios" width="100%" class="zoomable-img">
+            <figcaption>Deployment-grouped 5-fold CV (66,549 train rows) and unseen hold-out evaluation (16,464 test rows). Synthetic PER achieves R² = 0.998 only because it replicates the analytical formula in Equation (4), not real wireless links.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-11">
+        <h2 class="title is-4" style="text-align: center;">OBSS/PD Threshold Response &amp; Two-Cell Demonstration Sweep</h2>
+        <div class="content has-text-justified">
+          <p>
+            Across the 400 held-out deployments, Komondor simulated throughput rises from <code>26.2 Mbps</code> at <code>-82 dBm</code> to a peak of <code>27.8 Mbps</code> at <code>-77 dBm</code> before dropping to <code>25.3 Mbps</code> at <code>-62 dBm</code>. CatBoost faithfully reproduces this inverted-U shape and peaks at <code>-75 dBm</code> (within <code>2 dBm</code> over a 20 dB range), offset by <code>~2.7 Mbps</code> due to log-space <code>exp(·) - 1</code> retransformation bias. On the interactive two-cell preset (2 APs at 30 m, 3 STAs/AP at 7 m), a 21-point sweep runs in <code>~0.1 s</code> and identifies <code>-75 dBm</code> as optimal (<code>155.54 Mbps</code>, <code>+3.3%</code>, Jain <code>0.990</code>) before dropping below SR-disabled (<code>151.54 Mbps</code>) at <code>≥ -72 dBm</code>.
+          </p>
+        </div>
+        <div class="image-area">
+          <img src="./static/images/fig_obsspd_sweeps.svg" alt="Komondor vs CatBoost held-out OBSS/PD curve and two-cell demonstration sweep" width="100%" class="zoomable-img">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-11">
+        <h2 class="title is-4" style="text-align: center;">TreeSHAP Interpretability &amp; Scenario-Consistent Sensitivity</h2>
+        <div class="content has-text-justified">
+          <p>
+            Exact <b>TreeSHAP</b> on 2,000 stations (in <code>log(1 + Mbps)</code> units) shows that BSS size (<code>num_stas_in_bss = 0.48</code>) dominates throughput predictions, followed by strongest interferer RSSI (<code>0.19</code>), distance to nearest OBSS AP (<code>0.19</code>), heard OBSS AP count (<code>0.15</code>), serving distance (<code>0.14</code>), and serving RSSI (<code>0.12</code>), while fixed real-dataset settings (<code>channel_width_mhz</code>, <code>tx_power_dbm</code>, <code>cw_min</code>) have zero importance. Because naive PDP creates physically impossible rows, our <b>scenario-consistent PDP</b> recomputes SR eligibility and SINR at every threshold across 200 random scenarios (<code>18.0 → 16.9 Mbps</code>), complemented by one-factor sensitivity sweeps.
+          </p>
+        </div>
+        <div class="two-col-grid">
+          <figure>
+            <img src="./static/images/fig_shap_left.svg" alt="TreeSHAP mean absolute feature importance for CatBoost throughput model" width="100%" class="zoomable-img">
+            <figcaption>TreeSHAP mean |SHAP| in log(1 + Mbps) units over 2,000 stations.</figcaption>
+          </figure>
+          <figure>
+            <img src="./static/images/fig_pdp_right.svg" alt="Scenario-consistent partial dependence with 30 ICE curves and sensitivity sweeps" width="100%" class="zoomable-img">
+            <figcaption>Scenario-consistent PDP with 30 ICE curves and Table V sensitivity sweeps.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-11">
+        <h2 class="title is-4" style="text-align: center;">Per-Deployment Threshold Selection Audit (400 Held-Out Deployments)</h2>
+        <div class="content has-text-justified">
+          <p>
+            Evaluating per-deployment OBSS/PD selection across all 400 unseen deployments shows why pointwise regression is ideal for <b>fast screening</b> rather than fully automated ranking. While an oracle raises mean BSS A throughput by <code>+13.2%</code> (<code>51.29 → 58.08 Mbps</code>), the model-guided sweep gains <code>+5.6%</code> (<code>54.15 Mbps</code>, recovering <code>42%</code> of oracle gain; median loss <code>0.64 Mbps</code>, within <code>5 dB</code> in <code>60.0%</code> of deployments), slightly below the best fixed threshold <code>-77 dBm</code> (<code>+6.3%</code>, <code>47%</code>). Because Komondor's optimum is <code>-82 dBm</code> in <code>34%</code> of deployments while the regressor selects <code>-82 dBm</code> in only <code>3%</code> and clusters <code>62%</code> of choices in <code>[-79, -74] dBm</code>, training directly with a pairwise ranking loss is a key next step.
+          </p>
+        </div>
+        <div class="image-area">
+          <img src="./static/images/fig_threshold_audit.svg" alt="Threshold selection strategy comparison and simulated optimum vs model-selected OBSS/PD histogram" width="100%" class="zoomable-img">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="framework">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-11">
+        <h2 class="title is-4" style="text-align: center;">Framework</h2>
+        <div class="content has-text-justified">
+          <p>
+            The end-to-end system architecture is shown below: Komondor simulations (42,000 runs) and the documented synthetic PER generator feed a single shared analytical radio model (13 per-station features, preventing train/serve drift), followed by deployment-grouped Optuna GBDT training (<code>CatBoost</code>), TreeSHAP and scenario-consistent interpretability, and real-time serving via a <b>FastAPI</b> service and 3-page <b>Streamlit</b> dashboard (<code>~5.5 ms</code> for a 5-AP, 30-station layout; 206 automated tests).
+          </p>
+        </div>
+        <div class="image-area">
+          <img src="./static/images/framework.svg" alt="End-to-end IEEE 802.11ax Spatial Reuse GBDT training, interpretability, and FastAPI/Streamlit serving framework" width="100%" class="zoomable-img">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section pt-0" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title is-4">Citation</h2>
+    <pre class="selectable"><code>@inproceedings{sreeram2027spatialreuse,
+  title     = {Data-Driven Performance Modeling of IEEE 802.11ax Spatial Reuse Using Gradient Boosting Regressors},
+  author    = {Smriti Sreeram and Debadutta Khadanga and Jaya Subalakshmi Ramamoorthi},
+  booktitle = {IEEE ACCT 2027},
+  year      = {2027},
+  note      = {Accepted}
+}</code></pre>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <a class="icon-link" href="./Data-Driven%20Performance%20Modeling%20of%20IEEE%20802.11ax%20Spatial%20Reuse%20Using%20Gradient%20Boosting%20Regressors.pdf" target="_blank" rel="noopener" aria-label="Paper">
+        <i class="fas fa-file-pdf"></i>
+      </a>
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content has-text-centered">
+          <p>
+            Built on the public <a href="https://doi.org/10.5281/zenodo.5575058" target="_blank" rel="noopener">ITU AI/ML Challenge 2021 IEEE 802.11ax Spatial Reuse dataset</a> (ITU-ML5G-PS-004, CC BY 4.0, generated with Komondor).
+            The website template is adapted from <a href="https://github.com/nerfies/nerfies.github.io" target="_blank" rel="noopener">Nerfies</a> and <a href="https://depth-anything.github.io/" target="_blank" rel="noopener">Depth Anything</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Unobtrusive click-to-zoom lightbox -->
+<div id="imgLightbox" class="img-lightbox" hidden>
+  <button class="lightbox-close" aria-label="Close zoom">&times;</button>
+  <img id="lightboxImg" src="" alt="Zoomed figure" />
+</div>
+
+<script src="./static/js/carousel.js"></script>
+</body>
+</html>

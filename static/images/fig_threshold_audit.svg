@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="390" viewBox="0 0 1080 390" style="background:#ffffff;font-family:Google Sans, Noto Sans, -apple-system, BlinkMacSystemFont, sans-serif;">
+<rect x="4" y="4" width="528" height="382" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="22" y="32" font-size="15" font-weight="700" fill="#0f172a">A. Threshold Selection on 400 Held-Out (Table VII)</text>
+<text x="22" y="50" font-size="11.8" fill="#475569">Mean simulated BSS A throughput (Mbps) &amp; share of oracle gain</text>
+<line x1="200.3" y1="68" x2="200.3" y2="254" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="200.3" y="272" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">48</text>
+<line x1="240.6" y1="68" x2="240.6" y2="254" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="240.6" y="272" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">50</text>
+<line x1="280.9" y1="68" x2="280.9" y2="254" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="280.9" y="272" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">52</text>
+<line x1="321.1" y1="68" x2="321.1" y2="254" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="321.1" y="272" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">54</text>
+<line x1="361.4" y1="68" x2="361.4" y2="254" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="361.4" y="272" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">56</text>
+<line x1="401.7" y1="68" x2="401.7" y2="254" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="401.7" y="272" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">58</text>
+<line x1="442.0" y1="68" x2="442.0" y2="254" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="442.0" y="272" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">60</text>
+<line x1="266.6" y1="68" x2="266.6" y2="254" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="150.0" y="98" text-anchor="end" font-size="12.2" font-weight="500" fill="#0f172a">Default (-82 dBm)</text>
+<rect x="160.0" y="82" width="106.6" height="24" rx="4" fill="#94a3b8" fill-opacity="0.88"/>
+<text x="260.6" y="98" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#ffffff">51.29</text>
+<text x="520" y="98" text-anchor="end" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#94a3b8">0% oracle</text>
+<text x="150.0" y="142" text-anchor="end" font-size="12.2" font-weight="700" fill="#0f172a">Model Sweep</text>
+<rect x="160.0" y="126" width="164.2" height="24" rx="4" fill="#0f766e" fill-opacity="0.88"/>
+<text x="318.2" y="142" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#ffffff">54.15</text>
+<text x="520" y="142" text-anchor="end" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">+5.6% (42%)</text>
+<text x="150.0" y="186" text-anchor="end" font-size="12.2" font-weight="500" fill="#0f172a">Best Fixed (-77)</text>
+<rect x="160.0" y="170" width="171.0" height="24" rx="4" fill="#2563eb" fill-opacity="0.88"/>
+<text x="325.0" y="186" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#ffffff">54.49</text>
+<text x="520" y="186" text-anchor="end" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#2563eb">+6.3% (47%)</text>
+<text x="150.0" y="230" text-anchor="end" font-size="12.2" font-weight="700" fill="#0f172a">Oracle Optimum</text>
+<rect x="160.0" y="214" width="243.3" height="24" rx="4" fill="#d97706" fill-opacity="0.88"/>
+<text x="397.3" y="230" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#ffffff">58.08</text>
+<text x="520" y="230" text-anchor="end" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#d97706">+13.2% (100%)</text>
+<rect x="22" y="290" width="492" height="80" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="36" y="311" font-size="12.2" font-weight="700" fill="#0f172a">Per-Deployment Screening Diagnostics (n = 400):</text>
+<text x="36" y="335" font-size="10.8" fill="#475569">Within ±2 dB</text>
+<text x="36" y="355" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">35.5%</text>
+<text x="160" y="335" font-size="10.8" fill="#475569">Within ±5 dB</text>
+<text x="160" y="355" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#2563eb">60.0%</text>
+<text x="284" y="335" font-size="10.8" fill="#475569">Median Loss</text>
+<text x="284" y="355" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#d97706">0.64 Mbps</text>
+<text x="400" y="335" font-size="10.8" fill="#475569">Worse vs -82</text>
+<text x="400" y="355" font-size="13" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">21.0%</text>
+<rect x="548" y="4" width="528" height="382" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="566" y="32" font-size="15" font-weight="700" fill="#0f172a">B. Optimum vs. Model-Selected OBSS/PD (Fig. 7)</text>
+<rect x="566" y="45" width="12" height="12" rx="2" fill="#2563eb"/><text x="583" y="55" font-size="12" fill="#334155">Simulated optimum (34% at -82)</text>
+<rect x="782" y="45" width="12" height="12" rx="2" fill="#d97706"/><text x="799" y="55" font-size="12" fill="#334155">Model-selected (62% in -79..-74)</text>
+<line x1="602.0" y1="326.0" x2="1054.0" y2="326.0" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="594.0" y="330.0" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">0</text>
+<line x1="602.0" y1="283.2" x2="1054.0" y2="283.2" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="594.0" y="287.2" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">25</text>
+<line x1="602.0" y1="240.5" x2="1054.0" y2="240.5" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="594.0" y="244.5" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">50</text>
+<line x1="602.0" y1="197.7" x2="1054.0" y2="197.7" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="594.0" y="201.7" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">75</text>
+<line x1="602.0" y1="155.0" x2="1054.0" y2="155.0" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="594.0" y="159.0" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">100</text>
+<line x1="602.0" y1="112.2" x2="1054.0" y2="112.2" stroke="#e2e8f0" stroke-dasharray="2 3"/>
+<text x="594.0" y="116.2" text-anchor="end" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">125</text>
+<rect x="666.6" y="78.0" width="129.1" height="248.0" fill="#fffbeb" fill-opacity="0.75"/>
+<text x="731.1" y="94.0" text-anchor="middle" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#d97706">62% of picks</text>
+<rect x="604.0" y="93.4" width="8.3" height="232.6" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="613.3" y="305.5" width="8.3" height="20.5" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<text x="612.8" y="344" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-82</text>
+<rect x="625.5" y="305.5" width="8.3" height="20.5" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="634.8" y="307.2" width="8.3" height="18.8" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<rect x="647.0" y="298.6" width="8.3" height="27.4" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="656.3" y="302.1" width="8.3" height="23.9" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<text x="655.8" y="344" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-80</text>
+<rect x="668.6" y="300.3" width="8.3" height="25.7" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="677.8" y="255.9" width="8.3" height="70.1" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<rect x="690.1" y="296.9" width="8.3" height="29.1" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="699.4" y="267.8" width="8.3" height="58.2" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<text x="698.9" y="344" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-78</text>
+<rect x="711.6" y="269.6" width="8.3" height="56.4" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="720.9" y="290.1" width="8.3" height="35.9" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<rect x="733.1" y="295.2" width="8.3" height="30.8" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="742.4" y="201.1" width="8.3" height="124.9" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<text x="741.9" y="344" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-76</text>
+<rect x="754.7" y="295.2" width="8.3" height="30.8" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="763.9" y="240.5" width="8.3" height="85.5" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<rect x="776.2" y="305.5" width="8.3" height="20.5" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="785.5" y="276.4" width="8.3" height="49.6" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<text x="785.0" y="344" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-74</text>
+<rect x="797.7" y="286.7" width="8.3" height="39.3" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="807.0" y="296.9" width="8.3" height="29.1" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<rect x="819.2" y="308.9" width="8.3" height="17.1" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="828.5" y="300.3" width="8.3" height="25.7" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<text x="828.0" y="344" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-72</text>
+<rect x="840.8" y="305.5" width="8.3" height="20.5" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="850.0" y="296.9" width="8.3" height="29.1" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<rect x="862.3" y="307.2" width="8.3" height="18.8" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="871.5" y="305.5" width="8.3" height="20.5" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<text x="871.0" y="344" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-70</text>
+<rect x="883.8" y="308.9" width="8.3" height="17.1" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="893.1" y="305.5" width="8.3" height="20.5" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<rect x="905.3" y="315.7" width="8.3" height="10.3" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="914.6" y="312.3" width="8.3" height="13.7" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<text x="914.1" y="344" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-68</text>
+<rect x="926.9" y="312.3" width="8.3" height="13.7" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="936.1" y="310.6" width="8.3" height="15.4" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<rect x="948.4" y="314.0" width="8.3" height="12.0" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="957.6" y="315.7" width="8.3" height="10.3" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<text x="957.1" y="344" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-66</text>
+<rect x="969.9" y="308.9" width="8.3" height="17.1" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="979.2" y="315.7" width="8.3" height="10.3" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<rect x="991.4" y="307.2" width="8.3" height="18.8" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="1000.7" y="319.2" width="8.3" height="6.8" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<text x="1000.2" y="344" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-64</text>
+<rect x="1013.0" y="315.7" width="8.3" height="10.3" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="1022.2" y="317.4" width="8.3" height="8.6" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<rect x="1034.5" y="310.6" width="8.3" height="15.4" rx="1.5" fill="#2563eb" fill-opacity="0.88"/>
+<rect x="1043.7" y="319.2" width="8.3" height="6.8" rx="1.5" fill="#d97706" fill-opacity="0.90"/>
+<text x="1043.2" y="344" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-62</text>
+<text x="626.0" y="92.0" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#2563eb">34% sim</text>
+<text x="626.0" y="106.0" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#dc2626">(3% model)</text>
+<text x="828" y="368" text-anchor="middle" font-size="11.8" fill="#475569">OBSS/PD threshold of BSS A (dBm) - motivates pairwise ranking loss</text>
+</svg>

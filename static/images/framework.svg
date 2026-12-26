@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="360" viewBox="0 0 1180 360" style="background:#ffffff;font-family:Google Sans, Noto Sans, -apple-system, BlinkMacSystemFont, sans-serif;">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/></marker></defs>
+<rect x="8" y="18" width="200" height="324" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="108" y="46" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">1. Data Ingestion</text>
+<rect x="22" y="64" width="172" height="114" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="108" y="88" text-anchor="middle" font-size="12.2" font-weight="700" fill="#2563eb">ITU Komondor (Real)</text>
+<text x="108" y="110" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#334155">42,000 simulations</text>
+<text x="108" y="130" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#334155">83,013 STA rows</text>
+<text x="108" y="150" text-anchor="middle" font-size="11.2" fill="#475569">2,000 deployments</text>
+<text x="108" y="168" text-anchor="middle" font-size="11" fill="#475569">OBSS/PD -82..-62 dBm</text>
+<rect x="22" y="192" width="172" height="96" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+<text x="108" y="216" text-anchor="middle" font-size="12.2" font-weight="700" fill="#d97706">Synthetic Generator</text>
+<text x="108" y="238" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#334155">111,501 STA rows</text>
+<text x="108" y="258" text-anchor="middle" font-size="11.2" fill="#475569">4,000 scenarios (s=42)</text>
+<text x="108" y="276" text-anchor="middle" font-size="11" fill="#475569">Supplies PER (Eq. 1–5)</text>
+<text x="108" y="320" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">JSON Scenario Schema</text>
+<line x1="208" y1="176" x2="232" y2="176" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="238" y="18" width="214" height="324" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="345" y="46" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">2. Shared Radio Model</text>
+<rect x="252" y="64" width="186" height="96" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="345" y="88" text-anchor="middle" font-size="12.2" font-weight="700" fill="#0f172a">Analytical Physics</text>
+<text x="345" y="110" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#334155">PL(d) = 40.05 + 35log(d)</text>
+<text x="345" y="130" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#334155">RSSI = P_tx - PL(d)</text>
+<text x="345" y="150" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#334155">SINR → clip[-10,45]→[0,1]</text>
+<rect x="252" y="174" width="186" height="114" rx="8" fill="#fff1f2" stroke="#fecdd3"/>
+<text x="345" y="198" text-anchor="middle" font-size="12.2" font-weight="700" fill="#be123c">13 Per-Station Features</text>
+<text x="345" y="220" text-anchor="middle" font-size="11.2" fill="#881337">Distances &amp; RSSI / Interferer</text>
+<text x="345" y="240" text-anchor="middle" font-size="11.2" fill="#881337">BSS color state &amp; SR flag</text>
+<text x="345" y="260" text-anchor="middle" font-size="11.2" fill="#881337">BSS size, OBSS count, CW_min</text>
+<text x="345" y="278" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#be123c">1-to-1 feature mapping</text>
+<text x="345" y="320" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">Zero train/serve drift</text>
+<line x1="452" y1="176" x2="476" y2="176" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="482" y="18" width="222" height="324" rx="10" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+<text x="593" y="46" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f766e">3. GBDT + Optuna TPE</text>
+<rect x="496" y="64" width="194" height="94" rx="8" fill="#ffffff" stroke="#ccfbf1"/>
+<text x="593" y="88" text-anchor="middle" font-size="12.2" font-weight="700" fill="#0f172a">Leakage-Free Validation</text>
+<text x="593" y="110" text-anchor="middle" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#334155">5-Fold GroupKFold (ID)</text>
+<text x="593" y="130" text-anchor="middle" font-size="11.2" fill="#475569">20% unseen hold-out</text>
+<text x="593" y="148" text-anchor="middle" font-size="11" fill="#475569">66,549 train / 16,464 test</text>
+<rect x="496" y="172" width="194" height="116" rx="8" fill="#ffffff" stroke="#ccfbf1"/>
+<text x="593" y="196" text-anchor="middle" font-size="12.2" font-weight="700" fill="#0f766e">Best Model: CatBoost</text>
+<text x="593" y="218" text-anchor="middle" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#0f172a">log(1 + S) → exp(·) - 1</text>
+<text x="593" y="238" text-anchor="middle" font-size="11.2" fill="#475569">60 TPE trials · 750 trees</text>
+<text x="593" y="256" text-anchor="middle" font-size="11.2" fill="#475569">depth 5 · lr 0.020 · L2 1.28</text>
+<text x="593" y="278" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">R²=0.801 · MAE 6.20</text>
+<text x="593" y="320" text-anchor="middle" font-size="11.8" font-weight="700" fill="#0f766e">XGB / LGBM / CatBoost</text>
+<line x1="704" y1="176" x2="728" y2="176" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="734" y="18" width="214" height="324" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="841" y="46" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">4. Interpretability</text>
+<rect x="748" y="64" width="186" height="68" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="841" y="88" text-anchor="middle" font-size="12.2" font-weight="700" fill="#0f172a">Exact TreeSHAP</text>
+<text x="841" y="108" text-anchor="middle" font-size="11.2" fill="#475569">n = 2,000 stations</text>
+<text x="841" y="124" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#0f766e">BSS size #1 (0.48)</text>
+<rect x="748" y="144" width="186" height="72" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="841" y="168" text-anchor="middle" font-size="12.2" font-weight="700" fill="#0f172a">Consistent PDP + ICE</text>
+<text x="841" y="188" text-anchor="middle" font-size="11.2" fill="#475569">Recomputes SR &amp; SINR</text>
+<text x="841" y="206" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#2563eb">200 scenarios · 30 ICE</text>
+<rect x="748" y="228" width="186" height="60" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<text x="841" y="252" text-anchor="middle" font-size="12.2" font-weight="700" fill="#0f172a">Sensitivity &amp; Audit</text>
+<text x="841" y="274" text-anchor="middle" font-size="11" fill="#475569">Dist, Color, CW_min, Width</text>
+<text x="841" y="320" text-anchor="middle" font-size="12" font-weight="700" fill="#d97706">Versioned Contract</text>
+<line x1="948" y1="176" x2="972" y2="176" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="978" y="18" width="194" height="324" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="1075" y="46" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">5. Interactive App</text>
+<rect x="992" y="64" width="166" height="68" rx="8" fill="#f0fdfa" stroke="#0f766e" stroke-opacity="0.35"/>
+<text x="1075" y="88" text-anchor="middle" font-size="12.2" font-weight="700" fill="#0f766e">FastAPI Service</text>
+<text x="1075" y="108" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#334155">POST /predict /sweep</text>
+<text x="1075" y="124" text-anchor="middle" font-size="10.8" fill="#475569">HTTP 422 validation</text>
+<rect x="992" y="144" width="166" height="68" rx="8" fill="#fffbeb" stroke="#d97706" stroke-opacity="0.35"/>
+<text x="1075" y="168" text-anchor="middle" font-size="12.2" font-weight="700" fill="#d97706">Streamlit UI (3 pp.)</text>
+<text x="1075" y="188" text-anchor="middle" font-size="11" fill="#334155">Click-to-place canvas</text>
+<text x="1075" y="204" text-anchor="middle" font-size="10.8" fill="#475569">Insights &amp; Sweep pages</text>
+<rect x="992" y="224" width="166" height="64" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-opacity="0.35"/>
+<text x="1075" y="248" text-anchor="middle" font-size="12.2" font-weight="700" fill="#2563eb">Network Outputs</text>
+<text x="1075" y="268" text-anchor="middle" font-size="10.8" fill="#334155">Per-STA, Per-AP &amp; Jain</text>
+<text x="1075" y="310" text-anchor="middle" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">~5.5 ms / 30 STAs</text>
+<text x="1075" y="328" text-anchor="middle" font-size="11" fill="#475569">206 automated tests</text>
+</svg>

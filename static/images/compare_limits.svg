@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="425" viewBox="0 0 1060 425" style="background:#ffffff;font-family:Google Sans, Noto Sans, -apple-system, BlinkMacSystemFont, sans-serif;">
+<rect x="2" y="2" width="1056" height="421" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="28" y="38" font-size="17" font-weight="700" fill="#0f172a">Dataset Boundary Audit - Fixed Controls &amp; Synthetic PER</text>
+<rect x="812" y="16" width="222" height="30" rx="15" fill="#dc2626" fill-opacity="0.12"/>
+<text x="923" y="36" text-anchor="middle" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">Explicit Validity Guardrails</text>
+<rect x="28" y="60" width="242" height="242" rx="10" fill="#0f172a"/>
+<line x1="76.4" y1="70" x2="76.4" y2="292" stroke="#1e293b" stroke-width="1"/>
+<line x1="38" y1="108.4" x2="260" y2="108.4" stroke="#1e293b" stroke-width="1"/>
+<line x1="124.8" y1="70" x2="124.8" y2="292" stroke="#1e293b" stroke-width="1"/>
+<line x1="38" y1="156.8" x2="260" y2="156.8" stroke="#1e293b" stroke-width="1"/>
+<line x1="173.2" y1="70" x2="173.2" y2="292" stroke="#1e293b" stroke-width="1"/>
+<line x1="38" y1="205.2" x2="260" y2="205.2" stroke="#1e293b" stroke-width="1"/>
+<line x1="221.6" y1="70" x2="221.6" y2="292" stroke="#1e293b" stroke-width="1"/>
+<line x1="38" y1="253.6" x2="260" y2="253.6" stroke="#1e293b" stroke-width="1"/>
+<rect x="28" y="60" width="242" height="242" rx="10" fill="#ffffff"/>
+<text x="42" y="86" font-size="12.8" font-weight="700" fill="#0f172a">Real Dataset Scope (Table I)</text>
+<rect x="40" y="104" width="218" height="26" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="48" y="121" font-size="11" font-weight="700" fill="#0f172a">OBSS/PD</text>
+<text x="152" y="121" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">-82..-62</text>
+<text x="252" y="121" text-anchor="end" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">Learnable</text>
+<rect x="40" y="136" width="218" height="26" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="48" y="153" font-size="11" font-weight="700" fill="#0f172a">Width</text>
+<text x="152" y="153" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">20 MHz</text>
+<text x="252" y="153" text-anchor="end" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">Fixed</text>
+<rect x="40" y="168" width="218" height="26" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="48" y="185" font-size="11" font-weight="700" fill="#0f172a">CW_min</text>
+<text x="152" y="185" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">16 slots</text>
+<text x="252" y="185" text-anchor="end" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">Fixed</text>
+<rect x="40" y="200" width="218" height="26" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="48" y="217" font-size="11" font-weight="700" fill="#0f172a">TX Power</text>
+<text x="152" y="217" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">20 dBm</text>
+<text x="252" y="217" text-anchor="end" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">Fixed</text>
+<rect x="40" y="232" width="218" height="26" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="48" y="249" font-size="11" font-weight="700" fill="#0f172a">BSS Color</text>
+<text x="152" y="249" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">Unique</text>
+<text x="252" y="249" text-anchor="end" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#d97706">No collision</text>
+<rect x="40" y="264" width="218" height="26" rx="5" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="48" y="281" font-size="11" font-weight="700" fill="#0f172a">PER Label</text>
+<text x="152" y="281" text-anchor="middle" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#475569">Absent</text>
+<text x="252" y="281" text-anchor="end" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#d97706">Synthetic</text>
+<rect x="28" y="60" width="242" height="242" rx="10" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="149" y="330" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">ITU-ML5G-PS-004 Limits</text>
+<text x="149" y="350" text-anchor="middle" font-size="12.2" fill="#475569">Width, CW_min, TX power static</text>
+<rect x="288" y="60" width="242" height="242" rx="10" fill="#0f172a"/>
+<line x1="336.4" y1="70" x2="336.4" y2="292" stroke="#1e293b" stroke-width="1"/>
+<line x1="298" y1="108.4" x2="520" y2="108.4" stroke="#1e293b" stroke-width="1"/>
+<line x1="384.8" y1="70" x2="384.8" y2="292" stroke="#1e293b" stroke-width="1"/>
+<line x1="298" y1="156.8" x2="520" y2="156.8" stroke="#1e293b" stroke-width="1"/>
+<line x1="433.2" y1="70" x2="433.2" y2="292" stroke="#1e293b" stroke-width="1"/>
+<line x1="298" y1="205.2" x2="520" y2="205.2" stroke="#1e293b" stroke-width="1"/>
+<line x1="481.6" y1="70" x2="481.6" y2="292" stroke="#1e293b" stroke-width="1"/>
+<line x1="298" y1="253.6" x2="520" y2="253.6" stroke="#1e293b" stroke-width="1"/>
+<rect x="288" y="60" width="242" height="242" rx="10" fill="#ffffff"/>
+<text x="302" y="86" font-size="12.8" font-weight="700" fill="#0f172a">Synthetic vs. Real Targets</text>
+<text x="302" y="104" font-size="11" fill="#475569">Hold-out R² gap highlights realism</text>
+<text x="302" y="128" font-size="11.5" font-weight="600" fill="#334155">PER (Synthetic Eq. 4)</text>
+<rect x="302" y="135" width="172" height="18" rx="4" fill="#f1f5f9"/>
+<rect x="302" y="135" width="171.7" height="18" rx="4" fill="#d97706" fill-opacity="0.88"/>
+<text x="480" y="148" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#d97706">0.998</text>
+<text x="302" y="182" font-size="11.5" font-weight="600" fill="#334155">Tput (Synthetic Eq. 5)</text>
+<rect x="302" y="189" width="172" height="18" rx="4" fill="#f1f5f9"/>
+<rect x="302" y="189" width="169.9" height="18" rx="4" fill="#94a3b8" fill-opacity="0.88"/>
+<text x="480" y="202" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#94a3b8">0.988</text>
+<text x="302" y="236" font-size="11.5" font-weight="600" fill="#334155">Tput (Real Komondor)</text>
+<rect x="302" y="243" width="172" height="18" rx="4" fill="#f1f5f9"/>
+<rect x="302" y="243" width="137.8" height="18" rx="4" fill="#0f766e" fill-opacity="0.88"/>
+<text x="480" y="256" font-size="11.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">0.801</text>
+<text x="302" y="288" font-size="10.5" fill="#dc2626" font-weight="600">PER R² = 0.998 is formula-fit only</text>
+<rect x="288" y="60" width="242" height="242" rx="10" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+<text x="409" y="330" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Synthetic vs. Real Fit</text>
+<text x="409" y="350" text-anchor="middle" font-size="12.2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">Real 0.801 vs Synth 0.998</text>
+<g transform="translate(28, 380)"><rect x="0" y="0" width="12" height="12" rx="2" fill="#0f766e"/><text x="17" y="11" font-size="12.2" fill="#334155">Real-Data Learnable</text><rect x="160" y="0" width="12" height="12" rx="2" fill="#d97706"/><text x="177" y="11" font-size="12.2" fill="#334155">Synthetic / Extrap.</text><rect x="312" y="0" width="12" height="12" rx="2" fill="#dc2626"/><text x="329" y="11" font-size="12.2" fill="#334155">Fixed in ITU Data</text></g>
+<rect x="552" y="60" width="482" height="336" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="572" y="90" font-size="14.5" font-weight="700" fill="#0f172a">200-Scenario Sensitivity Sweeps (Table V)</text>
+<text x="710" y="123" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">Distance 2 m (real)</text>
+<rect x="718" y="112" width="154" height="16" rx="4" fill="#f1f5f9"/>
+<rect x="718" y="112" width="132.8" height="16" rx="4" fill="#0f766e" fill-opacity="0.88"/>
+<text x="1014" y="124" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">30.09 · PER 0.27</text>
+<text x="710" y="151" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">Distance 10 m (real)</text>
+<rect x="718" y="140" width="154" height="16" rx="4" fill="#f1f5f9"/>
+<rect x="718" y="140" width="62.7" height="16" rx="4" fill="#2563eb" fill-opacity="0.88"/>
+<text x="1014" y="152" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#2563eb">14.22 · PER 0.82</text>
+<text x="710" y="179" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">Distance 40 m (real)</text>
+<rect x="718" y="168" width="154" height="16" rx="4" fill="#f1f5f9"/>
+<rect x="718" y="168" width="52.9" height="16" rx="4" fill="#dc2626" fill-opacity="0.88"/>
+<text x="1014" y="180" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">11.99 · PER 0.99</text>
+<text x="710" y="207" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">CW_min 15→1023</text>
+<rect x="718" y="196" width="154" height="16" rx="4" fill="#f1f5f9"/>
+<rect x="718" y="196" width="77.2" height="16" rx="4" fill="#d97706" fill-opacity="0.88"/>
+<text x="1014" y="208" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#d97706">Flat 17.51 · PER↓</text>
+<text x="710" y="235" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">Width 20→160 MHz</text>
+<rect x="718" y="224" width="154" height="16" rx="4" fill="#f1f5f9"/>
+<rect x="718" y="224" width="76.9" height="16" rx="4" fill="#64748b" fill-opacity="0.88"/>
+<text x="1014" y="236" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#64748b">17.51→17.42 Mbps</text>
+<rect x="572" y="256" width="442" height="124" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="586" y="279" font-size="13" font-weight="700" fill="#0f172a">Why Explicit Scope Reporting Matters:</text>
+<text x="586" y="302" font-size="12.2" fill="#334155">Because the real ITU dataset holds channel width (20 MHz),</text>
+<text x="586" y="323" font-size="12.2" fill="#334155">CW_min (16), TX power (20 dBm) and unique BSS colors fixed,</text>
+<text x="586" y="344" font-size="12.2" fill="#334155">throughput stays flat in CW_min and PER reflects Eq. (4) only.</text>
+<text x="586" y="365" font-size="12.2" fill="#334155">The dashboard surfaces these caveats alongside every prediction.</text>
+</svg>
