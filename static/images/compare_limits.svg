@@ -72,26 +72,27 @@
 <g transform="translate(28, 380)"><rect x="0" y="0" width="12" height="12" rx="2" fill="#0f766e"/><text x="17" y="11" font-size="12.2" fill="#334155">Real-Data Learnable</text><rect x="160" y="0" width="12" height="12" rx="2" fill="#d97706"/><text x="177" y="11" font-size="12.2" fill="#334155">Synthetic / Extrap.</text><rect x="312" y="0" width="12" height="12" rx="2" fill="#dc2626"/><text x="329" y="11" font-size="12.2" fill="#334155">Fixed in ITU Data</text></g>
 <rect x="552" y="60" width="482" height="336" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
 <text x="572" y="90" font-size="14.5" font-weight="700" fill="#0f172a">200-Scenario Sensitivity Sweeps (Table V)</text>
-<text x="710" y="123" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">Distance 2 m (real)</text>
-<rect x="718" y="112" width="154" height="16" rx="4" fill="#f1f5f9"/>
-<rect x="718" y="112" width="132.8" height="16" rx="4" fill="#0f766e" fill-opacity="0.88"/>
-<text x="1014" y="124" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">30.09 · PER 0.27</text>
-<text x="710" y="151" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">Distance 10 m (real)</text>
-<rect x="718" y="140" width="154" height="16" rx="4" fill="#f1f5f9"/>
-<rect x="718" y="140" width="62.7" height="16" rx="4" fill="#2563eb" fill-opacity="0.88"/>
-<text x="1014" y="152" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#2563eb">14.22 · PER 0.82</text>
-<text x="710" y="179" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">Distance 40 m (real)</text>
-<rect x="718" y="168" width="154" height="16" rx="4" fill="#f1f5f9"/>
-<rect x="718" y="168" width="52.9" height="16" rx="4" fill="#dc2626" fill-opacity="0.88"/>
-<text x="1014" y="180" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">11.99 · PER 0.99</text>
-<text x="710" y="207" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">CW_min 15→1023</text>
-<rect x="718" y="196" width="154" height="16" rx="4" fill="#f1f5f9"/>
-<rect x="718" y="196" width="77.2" height="16" rx="4" fill="#d97706" fill-opacity="0.88"/>
-<text x="1014" y="208" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#d97706">Flat 17.51 · PER↓</text>
-<text x="710" y="235" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">Width 20→160 MHz</text>
-<rect x="718" y="224" width="154" height="16" rx="4" fill="#f1f5f9"/>
-<rect x="718" y="224" width="76.9" height="16" rx="4" fill="#64748b" fill-opacity="0.88"/>
-<text x="1014" y="236" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#64748b">17.51→17.42 Mbps</text>
+<text x="572" y="106" font-size="11" fill="#475569">Throughput from real-data model · PER from synthetic generator</text>
+<text x="710" y="129" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">Distance: 2 m</text>
+<rect x="718" y="118" width="154" height="15" rx="4" fill="#f1f5f9"/>
+<rect x="718" y="118" width="132.8" height="15" rx="4" fill="#0f766e" fill-opacity="0.88"/>
+<text x="1014" y="129.5" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#0f766e">30.09 · PER 0.27</text>
+<text x="710" y="155" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">Distance: 10 m</text>
+<rect x="718" y="144" width="154" height="15" rx="4" fill="#f1f5f9"/>
+<rect x="718" y="144" width="62.7" height="15" rx="4" fill="#2563eb" fill-opacity="0.88"/>
+<text x="1014" y="155.5" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#2563eb">14.22 · PER 0.82</text>
+<text x="710" y="181" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">Distance: 40 m</text>
+<rect x="718" y="170" width="154" height="15" rx="4" fill="#f1f5f9"/>
+<rect x="718" y="170" width="52.9" height="15" rx="4" fill="#dc2626" fill-opacity="0.88"/>
+<text x="1014" y="181.5" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#dc2626">11.99 · PER 0.99</text>
+<text x="710" y="207" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">CW_min: 15→1023</text>
+<rect x="718" y="196" width="154" height="15" rx="4" fill="#f1f5f9"/>
+<rect x="718" y="196" width="77.2" height="15" rx="4" fill="#d97706" fill-opacity="0.88"/>
+<text x="1014" y="207.5" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#d97706">Flat 17.51 · PER↓</text>
+<text x="710" y="233" text-anchor="end" font-size="11.3" font-weight="600" fill="#334155">Width: 20→160 MHz</text>
+<rect x="718" y="222" width="154" height="15" rx="4" fill="#f1f5f9"/>
+<rect x="718" y="222" width="76.9" height="15" rx="4" fill="#64748b" fill-opacity="0.88"/>
+<text x="1014" y="233.5" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#64748b">17.51→17.42 Mbps</text>
 <rect x="572" y="256" width="442" height="124" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
 <text x="586" y="279" font-size="13" font-weight="700" fill="#0f172a">Why Explicit Scope Reporting Matters:</text>
 <text x="586" y="302" font-size="12.2" fill="#334155">Because the real ITU dataset holds channel width (20 MHz),</text>

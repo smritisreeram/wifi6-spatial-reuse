@@ -48,8 +48,8 @@
 <circle cx="362" cy="184" r="64" fill="rgba(20,184,166,0.18)" stroke="#14b8a6" stroke-width="2" stroke-dasharray="6 3"/>
 <circle cx="458" cy="184" r="64" fill="rgba(251,191,36,0.16)" stroke="#fbbf24" stroke-width="2" stroke-dasharray="6 3"/>
 <line x1="376" y1="184" x2="444" y2="184" stroke="#f43f5e" stroke-width="2.4" stroke-dasharray="5 3"/>
-<rect x="334" y="84" width="150" height="24" rx="12" fill="rgba(20,184,166,0.22)" stroke="#14b8a6"/>
-<text x="409" y="100" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#5eead4">SR-ELIGIBLE @ -75 dBm</text>
+<rect x="322" y="84" width="174" height="24" rx="12" fill="rgba(20,184,166,0.22)" stroke="#14b8a6"/>
+<text x="409" y="100" text-anchor="middle" font-size="10.4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="700" fill="#5eead4">SR STEP (-77 → -75 dBm)</text>
 <circle cx="362" cy="184" r="11" fill="#14b8a6" stroke="#ffffff" stroke-width="2"/>
 <text x="362" y="188" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">C1</text>
 <circle cx="458" cy="184" r="11" fill="#fbbf24" stroke="#ffffff" stroke-width="2"/>
